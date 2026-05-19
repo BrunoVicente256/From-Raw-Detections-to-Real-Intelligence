@@ -1,0 +1,29 @@
+{
+    "resumo_executivo": [
+        "A taxa de conversão no dataset atual é de 32.4%, indicando um desempenho acima da média.",
+        "O perfil de abandono dominante mostra que homens adultos são os visitantes mais propensos a abandonar o site.",
+        "Nos últimos dados analisados, foram detectadas 5 anomalias significativas, com destaque para uma queda de tráfego em Z_N1 e um pico de tráfego em Z_C2."
+    ],
+    "insights": [
+        {
+            "id": "INS_01",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_N1",
+            "observacao": "A zona Z_N1 teve 4 visitantes (4% abaixo da média de 8).",
+            "implicacao": "Possível baixa de interesse no produto ou serviço oferecido nessa área.",
+            "recomendacao": "Avaliar a atenção dada ao marketing e promoções na zona Z_N1 para aumentar o tráfego.",
+            "urgencia": "BAIXA",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_02",
+            "categoria": "trafego_zona",
+            "titulo": "Pico de Afluência em Z_C2",
+            "observacao": "A zona Z_C2 teve 149 visitantes (107% acima da média de 136.3).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Aumentar a equipe de atendimento na zona Z_C2 entre as 12h e as 14h para lidar com o tráfego excessivo.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        }
+    ]
+}

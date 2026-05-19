@@ -1,0 +1,39 @@
+{
+    "resumo_executivo": [
+        "A taxa de conversão atual é de 32.4%, representando um aumento significativo em relação à média histórica.",
+        "O perfil de abandono mostra que homens adultos são os principais clientes que abandonam o site, com uma quantidade total de 7154 perdidos.",
+        "Uma análise detalhada dos dados revela quatro anomalias significativas no dataset."
+    ],
+    "insights": [
+        {
+            "id": "INS_01",
+            "categoria": "Queda de Tráfego",
+            "titulo": "Queda de Tráfego em Z_N1 às 13h",
+            "observacao": "A zona Z_N1 apresentou uma queda de tráfego de 4 visitantes reais em relação à média histórica de 8, com um desvio padrão de 1.8.",
+            "implicacao": "Esta queda pode indicar uma falha técnica ou uma baixa demanda no momento específico.",
+            "recomendacao": "Realizar uma verificação técnica na zona Z_N1 e considerar ajustes de horários para melhorar a demanda.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.9
+        },
+        {
+            "id": "INS_02",
+            "categoria": "Pico de Tráfego",
+            "titulo": "Pico de Tráfego em Z_C2 às 12h",
+            "observacao": "A zona Z_C2 apresentou um pico de tráfego de 149 visitantes reais em relação à média histórica de 136.3, com um desvio padrão de 2.9.",
+            "implicacao": "Este pico pode indicar uma promoção ou evento que atraiu mais visitantes ao site no momento específico.",
+            "recomendacao": "Avaliar se a promoção ou evento deve ser repetido para melhorar os resultados.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.9
+        },
+        {
+            "id": "INS_03",
+            "categoria": "Pico de Tráfego",
+            "titulo": "Picos de Tráfego em Z_S2 e Z_S6 às 10h",
+            "observacao": "As zonas Z_S2 e Z_S6 apresentaram picos de tráfego de 4 e 3 visitantes reais, respectivamente, em relação à média histórica de 1.2 para ambas as zonas, com desvios padrões de 0.5 e 0.4.",
+            "implicacao": "Esses picos podem indicar uma falha técnica ou uma baixa demanda no momento específico.",
+            "recomendacao": "Realizar uma verificação técnica nas zonas Z_S2 e Z_S6 para identificar possíveis problemas.",
+            "urgencia": "BAIXA",
+            "confianca": 0.85
+        }
+    ]
+}

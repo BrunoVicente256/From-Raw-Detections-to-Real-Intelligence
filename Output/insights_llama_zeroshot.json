@@ -1,0 +1,59 @@
+{
+    "resumo_executivo": [
+        "A taxa de conversão real é de 32,4%, com um perfil de abandono que destaca a perda de 7154 visitantes, sendo a maioria do sexo masculino e adulta.",
+        "O perfil de abandono revela uma tendência preocupante, com uma grande parcela de visitantes perdidos em áreas específicas da plataforma.",
+        "É fundamental identificar as causas subjacentes ao abandono para implementar medidas eficazes de retenção e melhoria da experiência do usuário."
+    ],
+    "insights": [
+        {
+            "id": "INS_01",
+            "categoria": "Pico de Tráfego",
+            "titulo": "Zona Z_S2 registou um pico de tráfego inesperado às 10h.",
+            "observacao": "O número de visitantes reais foi de 4, enquanto a média histórica era de 1,2.",
+            "implicacao": "Isso pode indicar uma demanda não prevista ou um problema na infraestrutura da zona.",
+            "recomendacao": "Reforçar o staff e verificar a capacidade de processamento da zona Z_S2 às 10h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.85
+        },
+        {
+            "id": "INS_02",
+            "categoria": "Queda de Tráfego",
+            "titulo": "Zona Z_N1 registou uma queda de tráfego inesperada às 13h.",
+            "observacao": "O número de visitantes reais foi de 4, enquanto a média histórica era de 8,0.",
+            "implicacao": "Isso pode indicar um problema na promoção da zona ou uma mudança no comportamento dos usuários.",
+            "recomendacao": "Reavaliar as estratégias de marketing e promover a zona Z_N1 às 13h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.8
+        },
+        {
+            "id": "INS_03",
+            "categoria": "Pico de Tráfego",
+            "titulo": "Zona Z_C2 registou um pico de tráfego inesperado às 12h.",
+            "observacao": "O número de visitantes reais foi de 149, enquanto a média histórica era de 136,3.",
+            "implicacao": "Isso pode indicar uma demanda não prevista ou um problema na infraestrutura da zona.",
+            "recomendacao": "Reforçar o staff e verificar a capacidade de processamento da zona Z_C2 às 12h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.9
+        },
+        {
+            "id": "INS_04",
+            "categoria": "Queda de Tráfego",
+            "titulo": "Zona Z_N5 registou uma queda de tráfego inesperada às 10h.",
+            "observacao": "O número de visitantes reais foi de 2, enquanto a média histórica era de 6,7.",
+            "implicacao": "Isso pode indicar um problema na promoção da zona ou uma mudança no comportamento dos usuários.",
+            "recomendacao": "Reavaliar as estratégias de marketing e promover a zona Z_N5 às 10h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.75
+        },
+        {
+            "id": "INS_05",
+            "categoria": "Pico de Tráfego",
+            "titulo": "Zona Z_S6 registou um pico de tráfego inesperado às 10h.",
+            "observacao": "O número de visitantes reais foi de 3, enquanto a média histórica era de 1,2.",
+            "implicacao": "Isso pode indicar uma demanda não prevista ou um problema na infraestrutura da zona.",
+            "recomendacao": "Reforçar o staff e verificar a capacidade de processamento da zona Z_S6 às 10h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.85
+        }
+    ]
+}

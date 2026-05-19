@@ -1,0 +1,59 @@
+{
+    "resumo_executivo": [
+        "A taxa de conversão real do nosso estabelecimento é de 32,4%, o que indica uma eficiência significativa na captura de clientes.",
+        "O perfil de abandono dominante é masculino e adulto, sugerindo que os nossos produtos podem estar atraentes para essa faixa etária.",
+        "As anomalias detectadas mostram um padrão de picos de tráfego em zonas específicas, o que pode indicar uma necessidade de ajustes na nossa estratégia de marketing."
+    ],
+    "insights": [
+        {
+            "id": "INS_01",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_S2",
+            "observacao": "A zona Z_S2 teve 4 visitantes (233% acima da média de 1,2).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Mudar layout para melhorar a circulação e evitar congestionamentos entre as 10h e as 12h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_02",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_C2",
+            "observacao": "A zona Z_C2 teve 149 visitantes (109% acima da média de 136,3).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Reforçar a reposição de stock preventivamente entre as 12h e as 14h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_03",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_N1",
+            "observacao": "A zona Z_N1 teve 4 visitantes (50% acima da média de 8,0).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Reforçar a promoção de produtos mais atraentes para essa faixa etária entre as 13h e as 15h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_04",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_S6",
+            "observacao": "A zona Z_S6 teve 3 visitantes (150% acima da média de 1,2).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Mudar layout para melhorar a circulação e evitar congestionamentos entre as 10h e as 12h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_05",
+            "categoria": "trafego_zona",
+            "titulo": "Anomalia de Afluência em Z_N5",
+            "observacao": "A zona Z_N5 teve 2 visitantes (30% acima da média de 6,7).",
+            "implicacao": "Risco de congestionamento físico no corredor e rutura de produtos base.",
+            "recomendacao": "Reforçar a promoção de produtos mais atraentes para essa faixa etária entre as 17h e as 19h.",
+            "urgencia": "ESTA_SEMANA",
+            "confianca": 0.95
+        }
+    ]
+}
